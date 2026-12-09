@@ -66,4 +66,5 @@ Software is based on ESPhome, and it is hypothetical, as I cannot test it.
 |R9, R10     |5,1 kOhm 1%          |2  |10       |Farnell |MRS25000C5101FCT00     |https://ie.farnell.com/vishay/mrs25000c5101fct00/res-5k1-1-600mw-axial-metal-film/dp/9469184           |1.30                       |
 |R14, R15    |100 Ohm 1%           |2  |10       |Farnell |MRS25000C1000FCT00     |https://ie.farnell.com/vishay/mrs25000c1000fct00/res-100r-1-600mw-axial-metal-film/dp/9463909          |1.29                       |
 |R16-R18     |10 kOhm 1%           |3  |10       |Farnell |MRS25000C1002FCT00     |https://ie.farnell.com/vishay/mrs25000c1002fct00/res-10k-1-600mw-axial-metal-film/dp/9463976           |0.80                       |
-| | | | | | | | |
+| - | PCB manufactured by Jlcpcb| 1 | 1 | - | - | Cannot add link, as this is not a function. Proof of pcb cost can be found in images.| 4 |
+| | | | | | | Total cost:| 29.97 |
