@@ -42,7 +42,11 @@ Software is based on ESPhome, and it is hypothetical, as I cannot test it.
 # IMPORTANT
 - I did not make Esphome.
 - I cannot test the software, so this is hypotethical. When i recieve it, I'll make a v2!!!!
-
+### DRC, ERC
+Pictures of ERC, DRC
+<img src="images/ERC.png" alt="ERC" width="600">
+<img src="images/DRC.png" alt="DRC" width="600">
+Problems can be seen in DRC, wich refer to the voltage converter's PTH points being too small. This is not a problem, as this is an official Footprint, and all PCB manufacturers suppor this, so this error causes no harm really. (Had to modify the schematic in a few places, but updated it (Old one still works, problems only about wrong leg settings (like: GND was set to output instead of power input.)))
 ### BOM
 |Ref no      |Part                 |Pcs|Min order|Importer|MPN                    |Link                                                                                                   |Price for minimum/needed($)|
 |------------|---------------------|---|---------|--------|-----------------------|-------------------------------------------------------------------------------------------------------|---------------------------|
